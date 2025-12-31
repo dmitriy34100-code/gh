@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flag Master 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-blur"></div>
+    
+    <div id="game-container">
+        <!-- Экран старта -->
+        <div id="start-screen" class="screen">
+            <div class="icon">🌍</div>
+            <h1>Flag Quiz 2025</h1>
+            <p>Угадай флаги Европы</p>
+            <button class="btn-main" onclick="game.start(1)">Начать Уровень 1</button>
+        </div>
+
+        <!-- Экран игры -->
+        <div id="game-screen" class="screen hidden">
+            <div class="stats-bar">
+                <div class="stat">
+                    <span class="label">LVL</span>
+                    <span id="level-val" class="val">1</span>
+                </div>
+                <div id="timer-box" class="stat hidden">
+                    <span class="label">TIME</span>
+                    <span id="timer-val" class="val highlight">60</span>
+                </div>
+                <div id="lives-box" class="stat">
+                    <span class="label">LIFE</span>
+                    <span id="lives-val" class="val">3</span>
+                </div>
+            </div>
+
+            <h2 id="country-name">Загрузка...</h2>
+            
+            <div id="options-grid" class="options-grid">
+                <!-- Сюда JS вставит 4 флага -->
+            </div>
+
+            <div id="message" class="message"></div>
+        </div>
+
+        <!-- Экран конца -->
+        <div id="end-screen" class="screen hidden">
+            <h2 id="end-title">Игра окончена</h2>
+            <p>Ваш счет: <span id="final-score">0</span></p>
+            <button class="btn-main" onclick="location.reload()">Заново</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
